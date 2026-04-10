@@ -1,0 +1,1 @@
+# Syntax-BigQuery-Ika-Nurmalika
